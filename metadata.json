@@ -1,0 +1,6 @@
+{
+  "name": "Campus Ambassador Hero",
+  "description": "A high-performance, minimalist, and dark-themed hero section for a campus ambassador program.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
